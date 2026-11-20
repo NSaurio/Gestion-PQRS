@@ -24,7 +24,8 @@ class Filters extends BaseConfig
         'honeypot'      => Honeypot::class,
         'invalidchars'  => InvalidChars::class,
         'secureheaders' => SecureHeaders::class,
-            ];
+        'auth' => \App\Filters\AuthFilter::class,
+    ];
 
     /**
      * List of filter aliases that are always
