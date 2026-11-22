@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Componets</title>
+
+  <link rel="stylesheet" href="./assets/css/style.css">
+</head>
+
+<body>
+  <div class="wrapper">
+    <div>
+      <app-list data-title="Lista de Usuarios" data-url="https://jsonplaceholder.typicode.com/users"
+        data-field="name"></app-list>
+    </div>
+    <div>
+      <app-list data-title="Lista de fotos" data-url="https://jsonplaceholder.typicode.com/photos?albumId=1"
+        data-field="thumbnailUrl" modePicture="true"></app-list>
+    </div>
+
+  </div>
+
+  <script src="./assets/js/main.js"></script>
+
+</body>
+
+</html>
